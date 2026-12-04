@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdulrahman Yahya | Portfolio</title>
+    <meta name="description" content="Abdulrahman Yahya — Computer Scientist, Computer Repair & Maintenance Specialist, and Phone Engineer. Games, apps, systems, and device repairs.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav>
+        <a href="#home" class="logo">
+            <svg class="logo-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#38bdf8"/>
+                        <stop offset="100%" stop-color="#7c3aed"/>
+                    </linearGradient>
+                </defs>
+                <polygon points="24,2 44,13 44,35 24,46 4,35 4,13"
+                         fill="url(#logoGrad)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                <polygon points="24,10 38,18 38,30 24,38 10,30 10,18"
+                         fill="none" stroke="#0ea5e9" stroke-width="2" opacity="0.7"/>
+                <text x="24" y="29" font-family="Arial, sans-serif" font-size="14" font-weight="900"
+                      fill="white" text-anchor="middle" letter-spacing="-0.5">AY</text>
+                <circle cx="37" cy="11" r="2.5" fill="#38bdf8"/>
+            </svg>
+            <span class="logo-text">ABDULRAHMAN<span class="logo-dot">.</span></span>
+        </a>
+        <ul>
+            <li><a href="#home" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" data-i18n="nav_about">About</a></li>
+            <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+            <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+            <li><a href="#testimonials" data-i18n="nav_testimonials">Testimonials</a></li>
+            <li><a href="#blog" data-i18n="nav_blog">Blog</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <select id="language-select" aria-label="Select language">
+                <option value="en">🇬🇧 EN</option>
+                <option value="sw">🇰🇪 SW</option>
+                <option value="ar">🇸🇦 AR</option>
+            </select>
+            <button id="theme-toggle" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section id="home">
+        <div class="hero-content">
+            <h1 data-i18n="hero_greeting">Hi, I'm <span>Abdulrahman Yahya</span></h1>
+            <p class="tagline">
+                <span data-i18n="hero_i_am">I am a</span>
+                <span id="typed-text"></span><span class="cursor">|</span>
+            </p>
+            <p class="hero-desc" data-i18n="hero_desc">
+                I build software, solve technical problems, and repair mobile devices.
+                Passionate about games, apps, and systems that make life easier.
+            </p>
+
+            <a href="Abdulrahman_Yahya_CV.pdf" download class="btn" data-i18n="btn_download_cv">
+                ⬇️ Download My CV
+            </a>
+            <a href="Abdulrahman_Yahya_CV.pdf" target="_blank" class="btn btn-outline" data-i18n="btn_view_cv">
+                👁️ View CV
+            </a>
+            <a href="#contact" class="btn btn-outline" data-i18n="btn_contact_me">Contact Me</a>
+
+            <div class="social-icons">
+                <a href="https://github.com/yahovicc" target="_blank" title="GitHub" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.7 1.1.7 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.6 18.4.5 12 .5z"/></svg>
+                </a>
+                <a href="https://linkedin.com/in/abdulrahman-yahya-a18206336" target="_blank" title="LinkedIn" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.3-1.8 3.5 0 4.2 2.3 4.2 5.3v6.3zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.5V9h3.6v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.8v20.4C0 23.2.8 24 1.8 24h20.4c1 0 1.8-.8 1.8-1.8V1.8C24 .8 23.2 0 22.2 0z"/></svg>
+                </a>
+                <a href="https://twitter.com/@yahovicc" target="_blank" title="X / Twitter" aria-label="Twitter">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M18.9 1.2h3.7l-8.1 9.3L24 22.8h-7.5l-5.9-7.7-6.7 7.7H.2l8.7-9.9L0 1.2h7.7l5.3 7 6-7zm-1.3 19.5h2L6.5 3.2H4.3l13.3 17.5z"/></svg>
+                </a>
+                <a href="https://wa.me/0701101796" target="_blank" title="WhatsApp" aria-label="WhatsApp">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.5-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.2-.7.2-1.3.2-1.5-.1-.1-.3-.2-.6-.4zM12 .5C5.7.5.5 5.7.5 12c0 2.1.6 4.1 1.7 5.9L.5 23.5l5.8-1.5c1.7 1 3.7 1.5 5.7 1.5 6.3 0 11.5-5.2 11.5-11.5S18.3.5 12 .5z"/></svg>
+                </a>
+            </div>
+        </div>
+        <img src="images/profile.jpg" alt="Abdulrahman Yahya" class="hero-img"
+             onerror="this.src='https://via.placeholder.com/300?text=Your+Photo'">
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+        <h2 data-i18n="about_title">About Me</h2>
+        <p data-i18n="about_p1">
+            I'm Abdulrahman Yahya, a versatile technology professional with a strong
+            foundation in computer science and hands-on experience in computer repair
+            and maintenance and mobile phone engineering.
+        </p>
+        <p data-i18n="about_p2">
+            I enjoy turning ideas into working software — from games and mobile apps
+            to academic management systems. Whether it's writing code or repairing a
+            device, I love the challenge of solving problems with technology.
+        </p>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills">
+        <h2 data-i18n="skills_title">Skills &amp; Expertise</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3 data-i18n="skill_cs_title">💻 Computer Science</h3>
+                <p data-i18n="skill_cs_desc">Software development, algorithms, problem solving, and system design.</p>
+                <div class="skill-tags">
+                    <span data-i18n="tag_programming">Programming</span>
+                    <span data-i18n="tag_gamedev">Game Dev</span>
+                    <span data-i18n="tag_appdev">App Dev</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3 data-i18n="skill_it_title">🔧 Computer Repair &amp; Maintenance</h3>
+                <p data-i18n="skill_it_desc">Hardware repair, preventive maintenance, upgrades, and diagnostics for desktop and laptop systems.</p>
+                <div class="skill-tags">
+                    <span data-i18n="tag_hw_repair">Hardware Repair</span>
+                    <span data-i18n="tag_maintenance">Maintenance</span>
+                    <span data-i18n="tag_upgrades">Upgrades</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3 data-i18n="skill_phone_title">📱 Phone Engineering</h3>
+                <p data-i18n="skill_phone_desc">Mobile device repair, flashing, diagnostics, and hardware troubleshooting.</p>
+                <div class="skill-tags">
+                    <span data-i18n="tag_repairs">Repairs</span>
+                    <span data-i18n="tag_flashing">Flashing</span>
+                    <span data-i18n="tag_diagnostics">Diagnostics</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+        <h2 data-i18n="projects_title">My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/game-project.jpg" alt="Game Development Project"
+                         onerror="this.src='https://via.placeholder.com/400x220/4f46e5/ffffff?text=Game+Project'">
+                </div>
+                <div class="project-body">
+                    <div class="project-icon">🎮</div>
+                    <h3 data-i18n="proj_game_title">Game Development</h3>
+                    <p data-i18n="proj_game_desc">Designed and built interactive games, focusing on gameplay mechanics, logic, and user experience.</p>
+                    <div class="project-tags">
+                        <span data-i18n="tag_gamedesign">Game Design</span>
+                        <span data-i18n="tag_logic">Logic</span>
+                        <span>UX</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/app-project.jpg" alt="App Building Project"
+                         onerror="this.src='https://via.placeholder.com/400x220/4f46e5/ffffff?text=App+Project'">
+                </div>
+                <div class="project-body">
+                    <div class="project-icon">📱</div>
+                    <h3 data-i18n="proj_app_title">App Building</h3>
+                    <p data-i18n="proj_app_desc">Developed mobile/desktop applications that solve real-world problems with clean, functional interfaces.</p>
+                    <div class="project-tags">
+                        <span>Mobile</span>
+                        <span>Desktop</span>
+                        <span>UI/UX</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/academic-project.jpg" alt="Academic Performance System"
+                         onerror="this.src='https://via.placeholder.com/400x220/4f46e5/ffffff?text=Academic+System'">
+                </div>
+                <div class="project-body">
+                    <div class="project-icon">📊</div>
+                    <h3 data-i18n="proj_academic_title">Academic Performance System</h3>
+                    <p data-i18n="proj_academic_desc">Built a system to record, manage, and analyze students' academic performance — helping schools track results easily.</p>
+                    <div class="project-tags">
+                        <span>Database</span>
+                        <span>Reports</span>
+                        <span>Management</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card project-card-repair">
+                <div class="project-image">
+                    <img src="images/repair-project.jpg" alt="Computer Repair & Maintenance"
+                         onerror="this.src='https://via.placeholder.com/400x220/10b981/ffffff?text=Computer+Repair'">
+                </div>
+                <div class="project-body">
+                    <div class="project-icon">🔧</div>
+                    <h3 data-i18n="proj_repair_title">Computer Repair &amp; Maintenance</h3>
+                    <p data-i18n="proj_repair_desc">
+                        Diagnosed, repaired, and maintained desktop and laptop systems —
+                        from hardware failures to full system upgrades and preventive servicing.
+                    </p>
+                    <div class="project-tags">
+                        <span data-i18n="tag_diagnostics">Diagnostics</span>
+                        <span data-i18n="tag_repairs">Repairs</span>
+                        <span data-i18n="tag_upgrades">Upgrades</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GITHUB STATS ===== -->
+    <section id="github-stats">
+        <h2 data-i18n="github_title">GitHub Activity</h2>
+        <p class="section-subtitle" data-i18n="github_subtitle">A live snapshot of my open-source activity</p>
+        <div class="github-stats-grid">
+            <div class="github-card">
+                <img src="https://github-readme-stats.vercel.app/api?username=yahovicc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000"
+                     alt="GitHub Stats" class="github-img">
+            </div>
+            <div class="github-card">
+                <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yahovicc&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000"
+                     alt="Top Languages" class="github-img">
+            </div>
+            <div class="github-card">
+                <img src="https://github-readme-streak-stats.herokuapp.com/?user=yahovicc&theme=tokyonight&hide_border=true&background=00000000"
+                     alt="GitHub Streak" class="github-img">
+            </div>
+        </div>
+        <div class="github-cta">
+            <a href="https://github.com/yahovicc" target="_blank" class="btn" data-i18n="github_visit">
+                🐙 Visit My GitHub Profile
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials">
+        <h2 data-i18n="testimonials_title">What People Say</h2>
+        <p class="section-subtitle" data-i18n="testimonials_subtitle">Feedback from clients and collaborators</p>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="quote-icon">❝</div>
+                <p class="testimonial-text" data-i18n="testimonial_1_text">
+                    YahyaTech fixed my phone in under an hour and explained everything clearly.
+                    Highly professional and honest work.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">AM</div>
+                    <div>
+                        <h4>Aminu Musa</h4>
+                        <p data-i18n="testimonial_1_role">Client — Phone Repair</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="quote-icon">❝</div>
+                <p class="testimonial-text" data-i18n="testimonial_2_text">
+                    My laptop wouldn't boot and I thought I'd lost everything. YahyaTech
+                    recovered my data and got it running better than new. Outstanding repair work.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">FA</div>
+                    <div>
+                        <h4>Fatima Ahmed</h4>
+                        <p data-i18n="testimonial_2_role">Laptop Repair Client</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="quote-icon">❝</div>
+                <p class="testimonial-text" data-i18n="testimonial_3_text">
+                    A talented developer. He turned our game concept into a working prototype
+                    in record time — brilliant problem solver.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">JK</div>
+                    <div>
+                        <h4>John Kamau</h4>
+                        <p data-i18n="testimonial_3_role">Startup Founder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section id="blog">
+        <h2 data-i18n="blog_title">Latest From My Blog</h2>
+        <p class="section-subtitle" data-i18n="blog_subtitle">Thoughts, tutorials, and lessons from my work</p>
+        <div class="blog-grid">
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="images/blog-1.jpg" alt="Common Phone Problems"
+                         onerror="this.src='https://via.placeholder.com/400x220/4f46e5/ffffff?text=Phone+Repair'">
+                </div>
+                <div class="blog-body">
+                    <span class="blog-tag" data-i18n="blog_tag_repair">Phone Repair</span>
+                    <h3 data-i18n="blog_1_title">5 Common Phone Problems and How to Fix Them</h3>
+                    <p data-i18n="blog_1_excerpt">
+                        From slow charging to overheating — here are the issues I see most often
+                        and practical steps you can take before bringing your phone in.
+                    </p>
+                    <div class="blog-meta">
+                        <span>📅 Jan 15, 2026</span>
+                        <span>⏱️ 5 min read</span>
+                    </div>
+                    <a href="#" class="blog-link" data-i18n="blog_read_more">Read More →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="images/blog-2.jpg" alt="Building Games"
+                         onerror="this.src='https://via.placeholder.com/400x220/4f46e5/ffffff?text=Game+Dev'">
+                </div>
+                <div class="blog-body">
+                    <span class="blog-tag" data-i18n="blog_tag_dev">Game Development</span>
+                    <h3 data-i18n="blog_2_title">How I Built My First Game — Lessons Learned</h3>
+                    <p data-i18n="blog_2_excerpt">
+                        The challenges, mistakes, and wins from designing my first game
+                        from scratch — and what I would do differently next time.
+                    </p>
+                    <div class="blog-meta">
+                        <span>📅 Feb 3, 2026</span>
+                        <span>⏱️ 7 min read</span>
+                    </div>
+                    <a href="#" class="blog-link" data-i18n="blog_read_more">Read More →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="images/blog-3.jpg" alt="Academic System"
+                         onerror="this.src='https://via.placeholder.com/400x220/4f46e5/ffffff?text=Academic+System'">
+                </div>
+                <div class="blog-body">
+                    <span class="blog-tag" data-i18n="blog_tag_systems">Systems</span>
+                    <h3 data-i18n="blog_3_title">Designing an Academic Performance System</h3>
+                    <p data-i18n="blog_3_excerpt">
+                        How I approached database design, user flows, and reporting for a
+                        school management system — from planning to launch.
+                    </p>
+                    <div class="blog-meta">
+                        <span>📅 Mar 12, 2026</span>
+                        <span>⏱️ 6 min read</span>
+                    </div>
+                    <a href="#" class="blog-link" data-i18n="blog_read_more">Read More →</a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="images/blog-4.jpg" alt="Computer Maintenance"
+                         onerror="this.src='https://via.placeholder.com/400x220/10b981/ffffff?text=Maintenance'">
+                </div>
+                <div class="blog-body">
+                    <span class="blog-tag" data-i18n="blog_tag_maintenance">Maintenance</span>
+                    <h3 data-i18n="blog_4_title">5 Signs Your Computer Needs Maintenance</h3>
+                    <p data-i18n="blog_4_excerpt">
+                        Slow performance, loud fans, overheating — here are the warning signs
+                        that your computer needs professional maintenance before it fails.
+                    </p>
+                    <div class="blog-meta">
+                        <span>📅 Apr 20, 2026</span>
+                        <span>⏱️ 5 min read</span>
+                    </div>
+                    <a href="#" class="blog-link" data-i18n="blog_read_more">Read More →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+        <h2 data-i18n="contact_title">Get In Touch</h2>
+        <p data-i18n="contact_subtitle">Have a project or need a repair? Let's talk.</p>
+
+        <form id="contact-form" class="contact-form" action="https://formspree.io/f/xljnrovz" method="POST">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required data-i18n-placeholder="form_name">
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Your Email" required data-i18n-placeholder="form_email">
+            </div>
+            <div class="form-group">
+                <select name="service" required class="form-select">
+                    <option value="">Select a service…</option>
+                    <option value="repair">Computer Repair</option>
+                    <option value="maintenance">Computer Maintenance</option>
+                    <option value="phone">Phone Repair</option>
+                    <option value="software">Software / App Development</option>
+                    <option value="game">Game Development</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <textarea name="message" rows="5" placeholder="Your Message" required data-i18n-placeholder="form_message"></textarea>
+            </div>
+            <button type="submit" class="btn" data-i18n="form_send">Send Message</button>
+            <p id="form-status" class="form-status"></p>
+        </form>
+
+        <div class="contact-links">
+            <a href="mailto:abdulrahmanyahya018@gmail.com">📧 abdulrahmanyahya018@gmail.com</a>
+            <a href="tel:+0701101796">📞 +256709634296</a>
+            <a href="https://linkedin.com/in/abdulrahman-yahya-a18206336" target="_blank">💼 LinkedIn</a>
+            <a href="https://github.com/yahovicc" target="_blank">🐙 GitHub</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p class="footer-line">© 2026 MY PERSONAL PORTFOLIO</p>
+        <p class="footer-line">Version 2.0.0</p>
+        <p class="footer-line">Developed by <strong>Yahovicc</strong></p>
+        <p class="footer-line">All rights reserved</p>
+    </footer>
+
+    <!-- ===== FLOATING WHATSAPP ===== -->
+    <a href="https://wa.me/0701101796?text=Hello%20Abdulrahman%2C%20I%20visited%20your%20portfolio!"
+       class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp" title="Chat with me on WhatsApp">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+            <path d="M17.5 14.4c-.3-.2-1.8-.9-2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.5-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.2-.7.2-1.3.2-1.5-.1-.1-.3-.2-.6-.4zM12 .5C5.7.5.5 5.7.5 12c0 2.1.6 4.1 1.7 5.9L.5 23.5l5.8-1.5c1.7 1 3.7 1.5 5.7 1.5 6.3 0 11.5-5.2 11.5-11.5S18.3.5 12 .5z"/>
+        </svg>
+        <span class="whatsapp-tooltip" data-i18n="whatsapp_tooltip">Chat with me</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+/* ===== CV STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background: #e5e7eb;
+    color: #1e293b;
+    padding: 2rem 1rem;
+    line-height: 1.6;
+}
+
+.cv-wrapper {
+    max-width: 850px;
+    margin: 0 auto;
+    background: white;
+    padding: 3rem 3rem 2rem;
+    border-radius: 6px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+.cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 3px solid #4f46e5;
+    margin-bottom: 2rem;
+}
+
+.cv-header h1 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    color: #0f172a;
+}
+
+.cv-title {
+    color: #4f46e5;
+    font-weight: 600;
+    margin-top: 0.3rem;
+}
+
+.cv-contact p {
+    font-size: 0.85rem;
+    color: #475569;
+    margin-bottom: 0.2rem;
+    text-align: right;
+}
+
+/* SECTIONS */
+.cv-section { margin-bottom: 2rem; }
+
+.cv-section h2 {
+    font-size: 1.1rem;
+    color: #4f46e5;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.cv-section p { color: #334155; }
+
+.cv-skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.cv-skills h3 {
+    font-size: 1rem;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.cv-skills ul {
+    padding-left: 1.2rem;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+.cv-skills li { margin-bottom: 0.25rem; }
+
+/* PROJECTS & EXPERIENCE */
+.cv-project { margin-bottom: 1.2rem; }
+
+.cv-project h3 {
+    font-size: 1rem;
+    color: #0f172a;
+    margin-bottom: 0.2rem;
+}
+
+.cv-project .cv-meta {
+    font-size: 0.85rem;
+    color: #4f46e5;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.cv-project p { font-size: 0.92rem; }
+
+.cv-project ul {
+    padding-left: 1.2rem;
+    font-size: 0.9rem;
+    color: #475569;
+    margin-top: 0.3rem;
+}
+
+/* FOOTER */
+.cv-footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+/* PRINT SETTINGS */
+@media print {
+    body { background: white; padding: 0; }
+    .cv-wrapper { box-shadow: none; border-radius: 0; max-width: 100%; padding: 1.5rem; }
+    .cv-header { page-break-after: avoid; }
+    .cv-section { page-break-inside: avoid; }
+}
+
+@page { margin: 1.5cm; }

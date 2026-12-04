@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+    <defs>
+        <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38bdf8"/>
+            <stop offset="100%" stop-color="#7c3aed"/>
+        </linearGradient>
+    </defs>
+    <polygon points="24,2 44,13 44,35 24,46 4,35 4,13" fill="url(#g)"/>
+    <polygon points="24,10 38,18 38,30 24,38 10,30 10,18"
+             fill="none" stroke="#0ea5e9" stroke-width="2" opacity="0.7"/>
+    <text x="24" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="900"
+          fill="white" text-anchor="middle" letter-spacing="-0.5">AY</text>
+</svg>
